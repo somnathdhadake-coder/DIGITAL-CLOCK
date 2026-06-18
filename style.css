@@ -1,0 +1,22 @@
+ 
+*{
+    margin: 0;
+    padding: 0;
+   
+    ;
+}
+body{
+background-color: black;
+}
+#clock{
+      display: inline-block;
+    color: red;
+    color: yellow;
+    width: 150%;
+    height: 150px;
+    text-align: center;
+    margin-top: 20%;
+    font-size: 180px;
+;
+    border: 2PX  RED ;
+}
